@@ -5,12 +5,12 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="fEaToMyy6UB9wNNbjnMG-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Energy aware" vertex="1">
-          <mxGeometry height="60" width="120" x="360" y="120" as="geometry" />
+          <mxGeometry height="60" width="120" x="380" y="60" as="geometry" />
         </mxCell>
         <mxCell id="fEaToMyy6UB9wNNbjnMG-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Emulators" vertex="1">
           <mxGeometry height="60" width="120" x="190" y="220" as="geometry" />
         </mxCell>
-        <mxCell id="fEaToMyy6UB9wNNbjnMG-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Optimisation" vertex="1">
+        <mxCell id="fEaToMyy6UB9wNNbjnMG-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Resource scheduling" vertex="1">
           <mxGeometry height="60" width="120" x="380" y="220" as="geometry" />
         </mxCell>
         <mxCell id="fEaToMyy6UB9wNNbjnMG-4" edge="1" parent="1" source="fEaToMyy6UB9wNNbjnMG-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fEaToMyy6UB9wNNbjnMG-2" value="">
@@ -37,6 +37,21 @@
         </mxCell>
         <mxCell id="fEaToMyy6UB9wNNbjnMG-11" parent="fEaToMyy6UB9wNNbjnMG-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Battery-Aware Energy Optimization&lt;br/&gt;for Satellite Edge Computing" vertex="1">
           <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qOPPmgzPvCEIT8IbjiYo-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Task Scheduling" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="qOPPmgzPvCEIT8IbjiYo-2" edge="1" parent="1" source="fEaToMyy6UB9wNNbjnMG-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="qOPPmgzPvCEIT8IbjiYo-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="630" as="sourcePoint" />
+            <mxPoint x="450" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qOPPmgzPvCEIT8IbjiYo-3" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="List" vertex="1">
+          <mxGeometry height="70" width="120" x="570" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="qOPPmgzPvCEIT8IbjiYo-4" parent="qOPPmgzPvCEIT8IbjiYo-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="(PHOENIX) In-Orbit Processing or Not? Sunlight-Aware Task Scheduling&lt;br&gt;for Energy-Efficient Space Edge Computing Networks" vertex="1">
+          <mxGeometry height="40" width="120" y="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
